@@ -1,0 +1,32 @@
+# Maven and distribution output
+/target/
+/dist/
+*.class
+*.jar
+*.exe
+*.msi
+# Private application state, downloaded content and recovery evidence
+**/.transferpilot-data/
+/data/
+/downloads/
+*.log
+*.part
+*.part.owner
+.transferpilot-*
+# Local configuration, credentials and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+# Editor and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini

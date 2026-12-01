@@ -1,0 +1,55 @@
+[INFO] Scanning for projects...
+[INFO]
+[INFO] ------------------< com.transferpilot:transferpilot >-------------------
+[INFO] Building transferpilot 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24699 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO]
+[INFO] --- resources:3.4.0:resources (default-resources) @ transferpilot ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.13.0:compile (default-compile) @ transferpilot ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 40 source files with javac [debug release 21] to target\classes
+[INFO]
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ transferpilot ---
+[INFO] skip non existing resourceDirectory <isolated-build>\src\test\resources
+[INFO]
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ transferpilot ---
+[INFO] No sources to compile
+[INFO]
+[INFO] --- surefire:3.6.1:test (default-test) @ transferpilot ---
+[INFO] No tests to run.
+[INFO]
+[INFO] --- jar:3.4.2:jar (default-jar) @ transferpilot ---
+[INFO] Building jar: <isolated-build>\target\transferpilot-0.1.0-SNAPSHOT.jar
+[INFO]
+[INFO] --- shade:3.6.0:shade (default) @ transferpilot ---
+[INFO] Including net.java.dev.jna:jna:jar:5.19.1 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-databind:jar:2.20.1 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-annotations:jar:2.20 in the shaded jar.
+[INFO] Including com.fasterxml.jackson.core:jackson-core:jar:2.20.1 in the shaded jar.
+[INFO] Excluding org.openjfx:javafx-controls:jar:21.0.9 from the shaded jar.
+[INFO] Excluding org.openjfx:javafx-controls:jar:win:21.0.9 from the shaded jar.
+[INFO] Excluding org.openjfx:javafx-graphics:jar:21.0.9 from the shaded jar.
+[INFO] Excluding org.openjfx:javafx-graphics:jar:win:21.0.9 from the shaded jar.
+[INFO] Excluding org.openjfx:javafx-base:jar:21.0.9 from the shaded jar.
+[INFO] Excluding org.openjfx:javafx-base:jar:win:21.0.9 from the shaded jar.
+[WARNING] jackson-annotations-2.20.jar, jackson-core-2.20.1.jar, jackson-databind-2.20.1.jar, jna-5.19.1.jar, transferpilot-0.1.0-SNAPSHOT.jar define 1 overlapping resource:
+[WARNING]   - META-INF/MANIFEST.MF
+[WARNING] maven-shade-plugin has detected that some files are
+[WARNING] present in two or more JARs. When this happens, only one
+[WARNING] single version of the file is copied to the uber jar.
+[WARNING] Usually this is not harmful and you can skip these warnings,
+[WARNING] otherwise try to manually exclude artifacts based on
+[WARNING] mvn dependency:tree -Ddetail=true and the above output.
+[WARNING] See https://maven.apache.org/plugins/maven-shade-plugin/
+[INFO] Replacing original artifact with shaded artifact.
+[INFO] Replacing <isolated-build>\target\transferpilot-0.1.0-SNAPSHOT.jar with <isolated-build>\target\transferpilot-0.1.0-SNAPSHOT-shaded.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.934 s
+[INFO] Finished at: 2026-12-01T11:45:18+02:00
+[INFO] ------------------------------------------------------------------------
