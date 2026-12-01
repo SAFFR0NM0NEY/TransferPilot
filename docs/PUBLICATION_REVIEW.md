@@ -53,8 +53,9 @@ included. The no-reuse proprietary approach follows the published FolioScope
 README; COPYRIGHT preserves proprietary rights without adding an open-source licence.
 
 No attributed third-party Java/CSS source or external artwork was found. Authorship
-and rights cannot be established from an unattributed source tree. **Owner
-confirmation of publication rights for inherited Java/CSS remains outstanding.**
+and rights cannot be independently established from an unattributed source tree.
+**The owner confirmed publication rights for inherited Java/CSS on 1 December 2026
+and explicitly approved creation and publication of the public repository.**
 Dependencies retain their own terms; see THIRD_PARTY_NOTICES.md. Inspection is not
 a dependency vulnerability audit or a legal ownership determination.
 
@@ -70,8 +71,8 @@ Availability must be rechecked when creating the repository.
 - Description: Windows JavaFX download manager with persistent queues, SHA-256 integrity verification and checkpoint-based recovery.
 - Topics: `java`, `javafx`, `maven`, `windows`, `download-manager`, `sha256`,
   `file-integrity`, `desktop-application`, `portfolio`.
-- No remote repository was created or pushed during preparation. Public publication
-  requires the user's explicit approval, as requested in the publication brief.
+- No remote repository was created or pushed during initial preparation. The owner
+  subsequently explicitly approved public creation and publication on 1 December 2026.
 
 Current limitations are documented in README.md. Missing screenshots, absent test
 sources and unverified desktop/recovery workflows are disclosed; no functionality

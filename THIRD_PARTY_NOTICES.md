@@ -19,5 +19,6 @@ licence/notice inventory. No third-party notices were removed.
 
 The supplied tree contains Java source and one CSS resource, with no external icon,
 font, image or copied asset bundle and no explicit third-party source attribution.
-This inspection cannot establish authorship or publication rights for inherited
-Java/CSS code. The owner must confirm those rights before public publication.
+This inspection cannot independently establish authorship or publication rights for
+inherited Java/CSS code. The owner confirmed those publication rights on
+1 December 2026. Third-party dependency terms remain applicable.

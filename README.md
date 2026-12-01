@@ -102,4 +102,4 @@ No screenshots, prior test reports or standalone distribution were supplied. No 
 
 Developed by Jean ([SAFFR0NM0NEY](https://github.com/SAFFR0NM0NEY)). Copyright (c) 2026 Jean. All rights reserved.
 
-TransferPilot is proprietary source published for portfolio review. No open-source licence or additional reuse, redistribution or commercial usage rights are granted. See [COPYRIGHT](COPYRIGHT) and [third-party notices](THIRD_PARTY_NOTICES.md). Ownership of inherited code and styling requires owner confirmation before publication.
+TransferPilot is proprietary source published for portfolio review. No open-source licence or additional reuse, redistribution or commercial usage rights are granted. See [COPYRIGHT](COPYRIGHT) and [third-party notices](THIRD_PARTY_NOTICES.md). The owner confirmed publication rights for inherited Java code and CSS styling on 1 December 2026.
